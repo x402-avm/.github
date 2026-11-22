@@ -27,6 +27,10 @@ npm install x402-avm-js algosdk
 
 Works on MainNet, TestNet, LocalNet and private networks, with ALGO or USDC.
 
+[![Watch the two-minute demo](https://x402-avm.github.io/videos/x402-avm-demo-poster.png)](https://x402-avm.github.io/videos/x402-avm-demo.mp4)
+
+Two-minute demo: a real payment on LocalNet, spend controls, TestNet and MainNet, and the docs.
+
 ## Start here
 
 - Documentation: https://x402-avm.github.io
