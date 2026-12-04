@@ -6,15 +6,15 @@ The x402-avm project takes the security of its payment protocols, client SDKs, a
 
 ## Supported Versions
 
-Security updates and vulnerability patches are actively provided for the following releases:
+Security fixes go into the latest minor release of each package. Please upgrade to it before reporting.
 
-| Package | Supported Versions | Status | Notes |
-| :--- | :--- | :--- | :--- |
-| `ai-economy-sdk` | `>= 0.4.0, < 0.5.0` | Supported | Compatible with official x402 2.28+ and CAIP-2 short IDs |
-| `x402-algorand` | `>= 0.2.0, < 0.3.0` | Supported | Algorand mechanism plugin for official x402 |
-| `x402-avm-js` | `>= 0.3.0, < 0.4.0` | Supported | TypeScript client with CAIP-2 short ID support |
+| Package | Supported | Current release |
+| :--- | :--- | :--- |
+| `ai-economy-sdk` | `0.5.x` | 0.5.1 |
+| `x402-algorand` | `0.3.x` | 0.3.0 |
+| `x402-avm-js` | `0.4.x` | 0.4.1 |
 
-Versions prior to those listed above (e.g., `ai-economy-sdk` < 0.4.0, `x402-algorand` < 0.2.0, `x402-avm-js` < 0.3.0) are deprecated and no longer receive bug fixes or security patches. Users should upgrade to the latest supported release.
+Older minor releases don't receive fixes.
 
 ---
 
